@@ -1,4 +1,5 @@
 class Solution {
+    //O(n) time and O(n) space
     public String reverseWords(String s) {
         String[] strArr=s.split("\\s+");
         StringBuilder sb=new StringBuilder();
